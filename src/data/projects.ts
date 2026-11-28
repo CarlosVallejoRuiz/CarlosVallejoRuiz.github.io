@@ -11,6 +11,7 @@ export interface Project {
   stack: string[]
   url?: string
   github?: string
+  pypi?: string
   previewImage: string
   status: ProjectStatus
 }
@@ -30,12 +31,14 @@ export const projects: Project[] = [
       es: "Proyecto Personal · 2026",
     },
     description: {
-      en: "CLI tool that reads codebase graphs and selects optimal subgraphs for LLM queries using PageRank + TF-IDF. Zero LLM calls. Ships an MCP server and HTML visualizer.",
-      es: "Herramienta CLI que lee grafos de código y selecciona subgrafos óptimos para consultas a LLMs usando PageRank + TF-IDF. Sin llamadas a LLMs. Incluye servidor MCP y visualizador HTML.",
+      en: "Gives an AI coding agent only the part of your codebase it needs, within a token budget. 96.1% mean token savings versus sending the whole graph, measured on a real project. Works on its own over MCP with Claude Code and stays in sync as the code changes: in a 10-session test, the agent called it unprompted in 9. Python CLI on PyPI as slurp-graph. Open source, MIT.",
+      // "96,1 %" uses U+202F (narrow no-break space)
+      es: "Le da a un agente de IA solo la parte del código que necesita, dentro de un presupuesto de tokens. Un 96,1 % de ahorro medio frente a enviar el grafo entero, medido en un proyecto real. Funciona solo por MCP con Claude Code y se actualiza al cambiar el código: en una prueba de 10 sesiones, el agente lo usó por su cuenta en 9. CLI de Python publicada en PyPI como slurp-graph. Código abierto, MIT.",
     },
-    stack: ["Python", "PageRank", "TF-IDF", "MCP"],
+    stack: ["Python", "PageRank", "TF-IDF", "MCP", "tree-sitter"],
     url: "https://imjuank.dev/slurp-web/",
     github: "https://github.com/CarlosVallejoRuiz/slurp",
+    pypi: "https://pypi.org/project/slurp-graph/",
     previewImage: "/images/slurp-preview.gif",
     status: "open-source",
   },

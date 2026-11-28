@@ -78,7 +78,7 @@ const statusES: Record<ProjectStatus, string> = {
         data-i18n-es={statusES[project.status]}
       >{statusEN[project.status]}</span>
 
-      {(project.github || project.url) && (
+      {(project.github || project.pypi || project.url) && (
         <div class="card-links">
           {project.github && (
             <a
@@ -88,6 +88,16 @@ const statusES: Record<ProjectStatus, string> = {
               rel="noopener noreferrer"
             >
               GITHUB ↗
+            </a>
+          )}
+          {project.pypi && (
+            <a
+              href={project.pypi}
+              class="link-btn"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              PYPI ↗
             </a>
           )}
           {project.url && (
