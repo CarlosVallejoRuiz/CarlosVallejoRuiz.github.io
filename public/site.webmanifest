@@ -1,0 +1,11 @@
+{
+  "name": "juank — Juan Carlos Vallejo Ruiz",
+  "short_name": "juank",
+  "icons": [
+    { "src": "/icon-192.png", "type": "image/png", "sizes": "192x192" },
+    { "src": "/icon-512.png", "type": "image/png", "sizes": "512x512" }
+  ],
+  "theme_color": "#E8E4DC",
+  "background_color": "#E8E4DC",
+  "display": "browser"
+}

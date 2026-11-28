@@ -18,7 +18,7 @@
   <text x="60" y="362" font-family="'Courier New', Courier, monospace" font-size="20" fill="#8B8B83">Full-Stack Dev &amp; AI Builder</text>
 
   <!-- RIGHT: domain — centered in right half -->
-  <text x="900" y="322" font-family="'Courier New', Courier, monospace" font-size="16" fill="#8B8B83" text-anchor="middle">carlosvallejoruiz.github.io</text>
+  <text x="900" y="322" font-family="'Courier New', Courier, monospace" font-size="16" fill="#8B8B83" text-anchor="middle">imjuank.dev</text>
 
   <!-- Version label — top right inside border -->
   <text x="1160" y="48" font-family="'Courier New', Courier, monospace" font-size="14" fill="#C4C0B8" text-anchor="end">v01.2026</text>

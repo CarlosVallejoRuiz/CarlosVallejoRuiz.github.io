@@ -13,8 +13,9 @@ const {
   description = 'Full-Stack Dev & AI Builder. Building AI-powered tools and products from Terrassa, Barcelona.',
 } = Astro.props;
 
-const canonicalURL = 'https://carlosvallejoruiz.github.io';
-const ogImage      = `${canonicalURL}/images/og-image.png`;
+// Absolute URLs derive from `site` in astro.config.mjs (https://imjuank.dev)
+const canonicalURL = new URL(Astro.url.pathname, Astro.site).href;
+const ogImage      = new URL('/images/og-image.png', Astro.site).href;
 ---
 
 <!doctype html>
@@ -56,7 +57,10 @@ const ogImage      = `${canonicalURL}/images/og-image.png`;
 
     <title>{title}</title>
 
+    <link rel="icon" href="/favicon.ico" sizes="32x32" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
